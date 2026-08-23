@@ -1,0 +1,59 @@
+entry point is web>index.php
+php yii-gives command 
+gii tool is used for make any function like crud
+php yii serve -to run project
+appasseets=we can define css and js here
+ commands- used to custom command
+ ------
+config-it sets all configurtion related things
+db-udes to connect db
+params=used to set gloabl variable
+test=used for automation testing
+web.php=
+---------------
+controllers.php
+it handle request
+--------
+mail=we define mail template
+-------
+models=we create roles and forms
+base
+activerecord models
+dynaimc models
+--------------
+runtime=we store files for caching
+and logs
+---------
+tests=we rite test cases here
+----------------
+vagrant
+------
+vendor=third party extension
+--------
+views=html code
+---------
+site=all we store assets site
+
+--------------------
+web=this is public folder all assets are compress stored here
+
+------------------------
+widgets=to show common code and use in common
+--------------------------------
+
+composerjson
+like package json
+--------------------------------
+requirements=php requirements.php
+php requirement =all this is available
+
+----------------------------
+yiii=cli k lia entrypoint
+
+----------------------------------
+
+
+
+
+
+
